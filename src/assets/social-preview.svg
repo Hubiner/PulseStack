@@ -1,0 +1,23 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="40" fill="#08111F"/>
+  <circle cx="242" cy="140" r="110" fill="#7FB0FF" fill-opacity="0.12"/>
+  <circle cx="940" cy="504" r="160" fill="#62E4C2" fill-opacity="0.08"/>
+  <rect x="86" y="80" width="1028" height="470" rx="32" fill="#0F1B2F" stroke="#B4CBFF" stroke-opacity="0.16"/>
+  <g>
+    <circle cx="160" cy="154" r="14" fill="#62E4C2"/>
+    <text x="188" y="162" fill="#F3F7FF" font-family="Space Grotesk, Arial, sans-serif" font-size="36" font-weight="700">PulseStack</text>
+    <text x="86" y="250" fill="#F3F7FF" font-family="Space Grotesk, Arial, sans-serif" font-size="72" font-weight="700">Landing page SaaS</text>
+    <text x="86" y="330" fill="#62E4C2" font-family="Space Grotesk, Arial, sans-serif" font-size="72" font-weight="700">premium para portfolio</text>
+    <text x="86" y="408" fill="#AAB9D6" font-family="Manrope, Arial, sans-serif" font-size="28" font-weight="500">HTML, CSS e JavaScript puro com tema claro/escuro, demo interativa e documentacao para GitHub e Vercel.</text>
+  </g>
+  <g>
+    <rect x="774" y="154" width="264" height="260" rx="28" fill="#152641" stroke="#B4CBFF" stroke-opacity="0.16"/>
+    <text x="806" y="208" fill="#AAB9D6" font-family="Manrope, Arial, sans-serif" font-size="20" font-weight="700">Pipeline health</text>
+    <text x="806" y="266" fill="#F3F7FF" font-family="Space Grotesk, Arial, sans-serif" font-size="42" font-weight="700">R$ 248k</text>
+    <text x="806" y="300" fill="#AAB9D6" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="500">MRR consolidado</text>
+    <rect x="806" y="338" width="40" height="36" rx="14" fill="#62E4C2"/>
+    <rect x="858" y="316" width="40" height="58" rx="14" fill="#7FB0FF"/>
+    <rect x="910" y="286" width="40" height="88" rx="14" fill="#62E4C2"/>
+    <rect x="962" y="250" width="40" height="124" rx="14" fill="#7FB0FF"/>
+  </g>
+</svg>
